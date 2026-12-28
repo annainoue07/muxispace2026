@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="Contact & Quotation | Muxi Space" data-title-zh="联系与报价 | 木兮空间">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Quotation | Muxi Space</title>
+  <meta name="description" content="Request a personalised quotation for a Muxi Space tea set or dining set.">
+  <meta property="og:title" content="Contact & Quotation | Muxi Space">
+  <meta property="og:description" content="Request a personalised quotation for a Muxi Space tea set or dining set.">
+  <meta property="og:image" content="https://muxispace.com/images/hero.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>try{if(localStorage.getItem('muxi-lang')==='zh')document.documentElement.classList.add('zh')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&family=Noto+Serif+SC:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/season.css">
+</head>
+<body>
+  <div class="season-banner" role="note"></div>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="/"><span class="brand-en">Muxi Space</span><span class="brand-zh">木兮空间</span></a>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+      <ul class="menu">
+        <li><a href="/"><span class="en">Home</span><span class="zh">首页</span></a></li>
+        <li><a href="/collections.html"><span class="en">Collections</span><span class="zh">系列与定制</span></a></li>
+        <li><a href="/about.html"><span class="en">About</span><span class="zh">品牌故事</span></a></li>
+        <li><a href="/contact.html" aria-current="page"><span class="en">Contact</span><span class="zh">联系咨询</span></a></li>
+        <li><button class="lang-toggle" type="button">中文</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow"><span class="en">Contact &amp; Quotation</span><span class="zh">联系与报价</span></span>
+        <h1><span class="en">Let's create something meaningful</span><span class="zh">让下一件作品，从对话开始</span></h1>
+        <p class="lead" style="margin:0 auto"><span class="en">Tell us about the piece you have in mind. We will reply by email with a personalised quotation.</span><span class="zh">告诉我们您心中的器物，我们将通过电子邮件为您提供专属报价。</span></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap contact-grid">
+        <div>
+          <h2 class="title" style="font-size:2rem"><span class="en">Enquiry form</span><span class="zh">定制咨询表</span></h2>
+          <form id="inquiry" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <!-- Web3Forms access key: replace with the key emailed to the owner from web3forms.com -->
+            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+            <input type="hidden" name="from_name" value="Muxi Space website">
+            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+            <div class="row">
+              <div class="field"><label for="f-name"><span class="en">Name</span><span class="zh">姓名</span> <span class="req">*</span></label><input id="f-name" name="name" required autocomplete="name"></div>
+              <div class="field"><label for="f-email"><span class="en">Email</span><span class="zh">电子邮箱</span> <span class="req">*</span></label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+            </div>
+            <div class="row">
+              <div class="field"><label for="f-phone"><span class="en">Phone</span><span class="zh">电话</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+              <div class="field"><label for="f-collection"><span class="en">Collection</span><span class="zh">意向系列</span></label><select id="f-collection" name="collection"><option value="" data-en="Select a collection" data-zh="请选择系列">Select a collection</option><option value="tea" data-en="Tea Ritual · Tea Set" data-zh="茗心 · 茶具组">Tea Ritual · Tea Set</option><option value="feast" data-en="Grand Feast · 16-Piece Dining Set" data-zh="华宴 · 十六件餐具组">Grand Feast · 16-Piece Dining Set</option><option value="reunion" data-en="Reunion · 12-Piece Dining Set" data-zh="团圆 · 十二件餐具组">Reunion · 12-Piece Dining Set</option><option value="serenity" data-en="Serenity · 6-Piece Dining Set" data-zh="静好 · 六件餐具组">Serenity · 6-Piece Dining Set</option><option value="other" data-en="Not sure yet / other" data-zh="尚未决定 / 其他">Not sure yet / other</option></select></div>
+            </div>
+            <div class="field"><label for="f-subject"><span class="en">Subject</span><span class="zh">主题</span> <span class="req">*</span></label><input id="f-subject" name="subject" required data-ph-en="e.g. Personalised tea set for my parents" data-ph-zh="例如：为父母定制茶具"></div>
+            <div class="field"><label for="f-message"><span class="en">Message</span><span class="zh">留言</span> <span class="req">*</span></label><textarea id="f-message" name="message" required data-ph-en="The name or character you would like (e.g. 福 or a family name), quantity, occasion and timing…" data-ph-zh="想要的名字或字样（如“福”或家族姓氏）、数量、用途及期望时间……"></textarea></div>
+            <button class="btn" type="submit"><span class="en">Send Enquiry</span><span class="zh">提交咨询</span></button>
+            <div class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <aside id="social" style="scroll-margin-top:90px">
+          <h2 class="title" style="font-size:2rem"><span class="en">Follow us</span><span class="zh">关注我们</span></h2>
+          <p style="color:var(--muted)"><span class="en">See our latest pieces and stories, or message us directly.</span><span class="zh">欣赏最新作品与故事，或直接与我们联系。</span></p>
+          <div class="social">
+            <div class="social-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg><div><b><span class="en">Instagram</span><span class="zh">Instagram</span></b><span class="handle"><span class="en">@muxispace (coming soon)</span><span class="zh">@muxispace（即将上线）</span></span></div></div>
+            <div class="social-item"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" fill="currentColor"/><text x="12" y="15.6" font-size="7.4" text-anchor="middle" fill="#fff" font-family="sans-serif" font-weight="700">小红书</text></svg><div><b><span class="en">Xiaohongshu</span><span class="zh">小红书</span></b><span class="handle"><span class="en">Coming soon</span><span class="zh">即将上线</span></span></div><div class="qr"><span class="en">QR code<br>coming soon</span><span class="zh">二维码<br>即将上线</span></div></div>
+            <div class="social-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.2 4C5.2 4 2 6.7 2 10c0 1.9 1 3.6 2.7 4.7l-.7 2.2 2.6-1.4c.8.2 1.7.4 2.6.4h.5a5.6 5.6 0 0 1-.2-1.5c0-3.3 3.1-5.9 7-5.9h.5C16.3 5.9 13.1 4 9.2 4Zm-2.4 3.2a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8Zm4.8 0a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8ZM16.9 9.6c-3.3 0-6 2.2-6 4.9s2.7 4.9 6 4.9c.7 0 1.4-.1 2-.3l2.1 1.1-.6-1.8c1.4-.9 2.5-2.3 2.5-3.9 0-2.7-2.7-4.9-6-4.9Zm-2 2.6a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5Zm4 0a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5Z"/></svg><div><b><span class="en">WeChat</span><span class="zh">微信</span></b><span class="handle"><span class="en">Scan to add us</span><span class="zh">扫码添加</span></span></div><div class="qr"><span class="en">QR code<br>coming soon</span><span class="zh">二维码<br>即将上线</span></div></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <script>
+    (function () {
+      var form = document.getElementById('inquiry'), status = form.querySelector('.form-status');
+      var zh = function () { return document.documentElement.classList.contains('zh'); };
+      var params = new URLSearchParams(location.search);
+      if (params.get('collection')) form.collection.value = params.get('collection');
+      if (params.get('subject')) form.subject.value = params.get('subject');
+      function show(msg, isErr) { status.innerHTML = msg; status.className = 'form-status show' + (isErr ? ' error' : ''); }
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!form.checkValidity()) {
+          show(zh() ? '请填写所有必填栏位，并确认电子邮箱格式正确。' : 'Please fill in all required fields and check your email address.', true);
+          form.reportValidity(); return;
+        }
+        if (form.access_key.value.indexOf('YOUR_') === 0) {
+          show(zh() ? '表单尚未连接邮箱（网站建设中）。' : 'This form is not connected to email yet (site under construction).', true); return;
+        }
+        var data = Object.fromEntries(new FormData(form));
+        data.subject = 'Muxi Space enquiry: ' + data.subject;
+        var btn = form.querySelector('button'); btn.disabled = true;
+        show(zh() ? '发送中……' : 'Sending…');
+        fetch(form.action, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) })
+          .then(function (r) { return r.json(); })
+          .then(function (res) {
+            if (res.success) { form.reset(); show(zh() ? '感谢您的咨询！我们将尽快通过电子邮件回复您。' : 'Thank you! Your enquiry has been sent. We will reply by email soon.'); }
+            else show((zh() ? '发送失败：' : 'Sorry, something went wrong: ') + (res.message || ''), true);
+          })
+          .catch(function () { show(zh() ? '网络错误，请稍后再试。' : 'Network error. Please try again later.', true); })
+          .finally(function () { btn.disabled = false; });
+      });
+    })();
+    </script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <div class="brand-en" style="font-family:var(--serif);font-size:1.6rem;letter-spacing:.12em">Muxi Space</div>
+          <div style="font-family:var(--serif-zh);letter-spacing:.3em;color:var(--gold);margin-bottom:14px">木兮空间</div>
+          <p><span class="en">Personalised shell porcelain, crafted in partnership with Osmanthus Hut, Taiwan.</span><span class="zh">与台湾木犀斋携手，为您定制专属的贝瓷器物。</span></p>
+        </div>
+        <div>
+          <h4><span class="en">Explore</span><span class="zh">浏览</span></h4>
+          <ul>
+            <li><a href="/collections.html"><span class="en">Collections</span><span class="zh">系列与定制</span></a></li>
+            <li><a href="/about.html"><span class="en">Our Story</span><span class="zh">品牌故事</span></a></li>
+            <li><a href="/contact.html"><span class="en">Request a Quote</span><span class="zh">定制咨询</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h4><span class="en">Follow</span><span class="zh">关注我们</span></h4>
+          <ul>
+            <li><a href="/contact.html#social">Instagram</a></li>
+            <li><a href="/contact.html#social"><span class="en">Xiaohongshu</span><span class="zh">小红书</span></a></li>
+            <li><a href="/contact.html#social"><span class="en">WeChat</span><span class="zh">微信</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copy">
+        <span>&copy; <span class="year">2026</span> Muxi Space · 木兮空间</span>
+        <span><span class="en">Handmade ceramics for everyday meals</span><span class="zh">手作瓷器 · 日常餐桌之美</span></span>
+      </div>
+    </div>
+  </footer>
+  <script src="/js/season.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

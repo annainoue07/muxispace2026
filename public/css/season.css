@@ -1,0 +1,7 @@
+/* =========================================================
+   CURRENT SEASONAL THEME
+   To change the theme, point the line below at another file
+   in css/themes/ (or delete it for no theme). Then update
+   the banner text in js/season.js.
+   ========================================================= */
+@import url("themes/cny-2027.css");
